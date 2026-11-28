@@ -3,7 +3,11 @@
   "replace_defaults": false,
   "remove": [
     "thaumcraft:crystal_air",
-    "thaumcraft:crystal_fire"
+    "thaumcraft:crystal_fire",
+    "OD:oreRuby",
+    "OD:oreSapphire",
+    "OD:orePeridot",
+    "OD:oreAmber"
   ],
   "add": [
     {
@@ -25,6 +29,26 @@
       "id": "thaumcraft:crystal_ignis",
       "target": "orange",
       "weight": 111
+    },
+    {
+      "id": "projectred-exploration:ore",
+      "target": "red",
+      "weight": 200
+    },
+    {
+      "id": "projectred-exploration:ore:1",
+      "target": "blue",
+      "weight": 200
+    },
+    {
+      "id": "projectred-exploration:ore:2",
+      "target": "green",
+      "weight": 200
+    },
+    {
+      "id": "fossil:amber_ore",
+      "target": "orange",
+      "weight": 184
     }
   ]
 }

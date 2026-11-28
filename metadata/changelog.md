@@ -29,6 +29,7 @@
 - MrCrayfish's Furniture Washing Machine no longer shuts off at the end of a wash cycle while Soapy Water is still in its soap slot.
 - Marble blocks not being chiseable into Marble Bricks due to Unlimited Chisel Works.
 - Rockhounding Chemistry's item tooltips adding 3 to 4 seconds to game loading; they no longer rebuild every Mineral Sizer, Leaching Vat and Retention Vat recipe's output list for each item.
+- Environmental Tech Void Ore Miners give Project Red's Ruby, Sapphire and Peridot Ores and Fossils and Archeology's Amber Ore again, instead of Biomes O' Plenty's.
 
 ### Removed
 
