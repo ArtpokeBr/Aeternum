@@ -277,3 +277,24 @@ for (i in 0..10) {
 }
 
 //=================================================================================================
+
+//Methanol and Coal Tar as generator fuels ========================================================
+//Rockhounding's gases (Syngas, Hydrogen...) only move through its own gas pipelines, so other
+//generators get its liquids instead. Methanol (Gas Reformer: Syngas + Water Vapour) burns at 80% of
+//Ethanol, Coal Tar like Creosote. NuclearCraft's Methanol is the same fluid. IE and Immersive
+//Technology fuels are in scripts/mods/rockhounding.zs, Industrial Renewal's in its config.
+mods.thermalexpansion.compression.add(fluid('methanol'), 400000)
+mods.thermalexpansion.compression.add(fluid('coal_tar'), 40000)
+
+mods.enderio.fluid_fuel.addFuel(fluid('methanol'), 128, 6000)
+mods.enderio.fluid_fuel.addFuel(fluid('coal_tar'), 20, 6000)
+
+mods.actuallyadditions.oil_gen.recipeBuilder()
+    .fluidInput(fluid('methanol'))
+    .amount(160)
+    .time(250)
+.register()
+
+mods.ic2.semi_fluid_generator.add(fluid('methanol'), 100, 32)
+
+//=================================================================================================

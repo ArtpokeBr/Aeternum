@@ -114,3 +114,13 @@ for i in 0 .. 14 {
 }
 
 // ================================================================================================
+
+// Methanol: Immersive Engineering and Immersive Technology fuels ==================================
+// The GroovyScript side (Thermal, Ender IO, Actually Additions, IC2) and the reason are in
+// groovy/postInit/mods/rockhound.groovy. Values are 80% of Biodiesel's.
+
+mods.immersiveengineering.DieselHandler.addFuel(<liquid:methanol>, 100);
+mods.immersivetechnology.GasTurbine.addFuel(<liquid:fluegas> * 1000, <liquid:methanol> * 200, 10);
+mods.immersivetechnology.BoilerLiquid.addFuel(<liquid:methanol> * 12, 10, 0.1, 600.0);
+
+// ================================================================================================

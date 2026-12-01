@@ -8,6 +8,8 @@
 
 - Environmental Materials' stones (Hardened Stone, Granodiorite, Pumice, Travertine, Taconite, Blueschist and Greenschist) can be chiseled between their plain, Bricks, Paver and Tiles blocks, and its Marble and Basalt blocks now join Chisel's Marble and Basalt groups.
 - Environmental Materials' Basalt is enabled again, with its Bricks, Paver, Tiles, slabs, stairs and walls.
+- Rockhounding Chemistry's Methanol (also NuclearCraft's) is now a fuel in the Thermal Compression Dynamo, Ender IO Combustion Generator, Actually Additions Oil Generator, IC2 Semifluid Generator, Immersive Engineering Diesel Generator, Immersive Technology Gas Turbine and Liquid Fuel Boiler, and Industrial Renewal's Steam Boiler and Fluid Generator, at about 80% of Ethanol or Biodiesel.
+- Rockhounding Chemistry's Coal Tar burns like Creosote in the Thermal Compression Dynamo and the Ender IO Combustion Generator.
 
 ### Changed
 
