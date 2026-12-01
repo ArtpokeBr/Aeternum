@@ -10,6 +10,8 @@
 - Environmental Materials' Basalt is enabled again, with its Bricks, Paver, Tiles, slabs, stairs and walls.
 - Rockhounding Chemistry's Methanol (also NuclearCraft's) is now a fuel in the Thermal Compression Dynamo, Ender IO Combustion Generator, Actually Additions Oil Generator, IC2 Semifluid Generator, Immersive Engineering Diesel Generator, Immersive Technology Gas Turbine and Liquid Fuel Boiler, and Industrial Renewal's Steam Boiler and Fluid Generator, at about 80% of Ethanol or Biodiesel.
 - Rockhounding Chemistry's Coal Tar burns like Creosote in the Thermal Compression Dynamo and the Ender IO Combustion Generator.
+- NuclearCraft's Rock Crusher now crushes the pack's other stones into chance-based dusts: Marble, Limestone, Alabaster, Porphyry, Basalt, Blackstone, Gilded Blackstone, Jasper, Slate, Tuff, Calcite, Volcanic Rock, and Railcraft's Abyssal and Quarried Stone.
+- NuclearCraft's Rock Crusher can recycle Twilight Forest structure blocks (Castle Bricks, Deadrock, Maze Stone, Underbrick, Rune Bricks, Aurora Blocks) and Thaumic Augmentation's Void Stones, as in Enigmatica 2 Expert Extended.
 
 ### Changed
 
