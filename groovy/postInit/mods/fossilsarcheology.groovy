@@ -1,3 +1,26 @@
+//Amber Unification: Thaumcraft's Amber is the pack's amber. Fossils' Amber Ore doesn't generate and
+//its Amber has no recipes, so both are hidden; leftovers convert to Thaumcraft's.
+// =================================================================================================
+
+mods.jei.ingredient.hide(item('fossil:amber'))
+mods.jei.ingredient.hide(item('fossil:amber_ore'))
+ore_dict.remove('gemAmber', item('fossil:amber'))
+ore_dict.remove('oreAmber', item('fossil:amber_ore'))
+
+crafting.shapelessBuilder()
+    .name('aeternum:fossil_amber_conversion')
+    .input([item('fossil:amber')])
+    .output(item('thaumcraft:amber'))
+.register()
+
+crafting.shapelessBuilder()
+    .name('aeternum:fossil_amber_ore_conversion')
+    .input([item('fossil:amber_ore')])
+    .output(item('thaumcraft:ore_amber'))
+.register()
+
+//=================================================================================================
+
 // Fossil Block processing - alternate to picking/finding bones by hand, using the 4 most
 // common drops from breaking a Fossil block (Biofossil, Relic Scrap, Bone, Plant Fossil)
 // Enhanced SAG Mill only, bonus outputs scale with grinding balls.

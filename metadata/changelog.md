@@ -22,6 +22,7 @@
 - Rockhounding Chemistry's gauze catalysts are now made in the Immersive Engineering Metal Press with the new Metal Press Mold: Gauze (from the Molds blueprint), 1 ingot per catalyst.
 - Rockhounding Chemistry's Basic Logic Chip has a new alternative recipe: an AE2 Logic Processor surrounded by 4 Iron Foils and 4 Quartz Slivers makes 2 chips.
 - Embers' Ember Modifier for Environmental Tech Void Miners is disabled for now: Embers doesn't support the updated Environmental Tech yet.
+- Amber unification: Industrial Foregoing's Laser Drill no longer mines Biomes O' Plenty's Amber Ore (it still mines Thaumcraft's), the Botania Orechid makes Thaumcraft's Amber Ore, and Roots' Transmutation turns Biomes O' Plenty's Amber Ore into Thaumcraft's.
 
 ### Fixed
 
@@ -29,11 +30,12 @@
 - MrCrayfish's Furniture Washing Machine no longer shuts off at the end of a wash cycle while Soapy Water is still in its soap slot.
 - Marble blocks not being chiseable into Marble Bricks due to Unlimited Chisel Works.
 - Rockhounding Chemistry's item tooltips adding 3 to 4 seconds to game loading; they no longer rebuild every Mineral Sizer, Leaching Vat and Retention Vat recipe's output list for each item.
-- Environmental Tech Void Ore Miners give Project Red's Ruby, Sapphire and Peridot Ores and Fossils and Archeology's Amber Ore again, instead of Biomes O' Plenty's.
+- Environmental Tech Void Ore Miners give Project Red's Ruby, Sapphire and Peridot Ores and Thaumcraft's Amber Ore again, instead of Biomes O' Plenty's.
 
 ### Removed
 
 - Rockhounding Chemistry's Profiling Bench: all of its recipes now live in other machines, so it can no longer be crafted and is hidden in JEI.
+- Fossils and Archeology's Amber and Amber Ore are hidden and lose their Amber ore dictionary tags; any you have convert into Thaumcraft's Amber and Amber Ore in a crafting grid.
 
 ---
 

@@ -46,7 +46,7 @@
       "weight": 200
     },
     {
-      "id": "fossil:amber_ore",
+      "id": "thaumcraft:ore_amber",
       "target": "orange",
       "weight": 184
     }
