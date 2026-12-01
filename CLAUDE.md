@@ -35,6 +35,7 @@ Detail lives in the Obsidian LLM Wiki, `E:/Documents/Black Mesa Vault/Concepts/`
 | Log noise, `config/sasit.cfg` | `Aeternum Log Filtering.md` |
 | Performance mods (Celeritas, LoliASM, VintageFix, UT), StellarCore options | `Aeternum Performance Mods.md`, `Aeternum StellarCore Conflicts.md` |
 | Changelog entries (layout, which version block, style) | `Aeternum Changelog.md` |
+| Generator fuels (adding a fluid fuel, Rockhounding gases) | `Aeternum Generator Fuels.md` |
 
 At the end of a change that alters how the pack works, run the `docs-keeper` agent with the base commit (or "uncommitted") and the feature names; it briefs the Librarian. Don't add folder `CLAUDE.md` files or `metadata/docs/claude/` notes.
 
